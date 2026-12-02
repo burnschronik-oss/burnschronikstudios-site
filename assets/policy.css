@@ -1,0 +1,30 @@
+/* Presentation only. Policy wording lives in the HTML and is not set here. */
+
+.policy-doc {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 1.6rem 0 2.6rem;
+}
+
+.policy-doc h1,
+.policy-doc h2,
+.policy-doc h3 {
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+  font-weight: 700;
+}
+
+.policy-doc h1 { font-size: 1.8rem; }
+.policy-doc h2 { font-size: 1.2rem; margin-top: 1.8rem; }
+
+.policy-doc code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.95em;
+}
+
+.policy-doc hr {
+  border: 0;
+  border-top: 1px solid rgba(154, 244, 255, 0.28);
+  margin: 1.6rem 0;
+}

@@ -2,79 +2,272 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BurnsChronik Studios | Independent apps and games from Temecula, CA</title>
-<meta name="description" content="BurnsChronik Studios is a solo, self-funded independent app and game studio in Temecula, California, founded by Sean Burns. Home of BurnsChronik Games.">
-<meta name="theme-color" content="#0b0f1a">
-<meta property="og:title" content="BurnsChronik Studios">
-<meta property="og:description" content="A solo, self-funded independent app and game studio in Temecula, CA.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BurnsChronik Studios | Games and apps from Temecula, CA</title>
+<meta name="description" content="BurnsChronik Studios publishes Melt Merge and Neon Cube Blasters on Google Play, with more games and everyday apps in development. Temecula, California.">
+<link rel="canonical" href="https://burnschronikstudios.com/">
+<meta name="theme-color" content="#070b14">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="BurnsChronik Studios | Games and apps from Temecula, CA">
+<meta property="og:description" content="BurnsChronik Studios publishes Melt Merge and Neon Cube Blasters on Google Play, with more games and everyday apps in development. Temecula, California.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://burnschronikstudios.com/">
-<link rel="canonical" href="https://burnschronikstudios.com/">
-<link rel="stylesheet" href="style.css">
+<meta property="og:site_name" content="BurnsChronik Studios">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://burnschronikstudios.com/assets/og/studio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BurnsChronik Studios wordmark over a retro sunset and perspective grid">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BurnsChronik Studios | Games and apps from Temecula, CA">
+<meta name="twitter:description" content="BurnsChronik Studios publishes Melt Merge and Neon Cube Blasters on Google Play, with more games and everyday apps in development. Temecula, California.">
+<meta name="twitter:image" content="https://burnschronikstudios.com/assets/og/studio.jpg">
+<meta name="twitter:image:alt" content="BurnsChronik Studios wordmark over a retro sunset and perspective grid">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/orbitron-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://burnschronikstudios.com/#organization",
+      "name": "BurnsChronik Studios",
+      "url": "https://burnschronikstudios.com/",
+      "logo": "https://burnschronikstudios.com/assets/brand/mark-512.png",
+      "email": "sean@burnschronikstudios.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Temecula",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      },
+      "brand": {
+        "@type": "Brand",
+        "name": "BurnsChronik Games"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://burnschronikstudios.com/#website",
+      "url": "https://burnschronikstudios.com/",
+      "name": "BurnsChronik Studios",
+      "publisher": {
+        "@id": "https://burnschronikstudios.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Melt Merge",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "description": "Melt ice, merge steam in a cozy merge puzzle. Santa's Village is live!",
+      "url": "https://burnschronikstudios.com/games/melt-merge/",
+      "image": "https://burnschronikstudios.com/assets/games/melt-merge/icon-512.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "BurnsChronik Games"
+      },
+      "publisher": {
+        "@id": "https://burnschronikstudios.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.burnschronik.latent"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Neon Cube Blasters: 3D Puzzle",
+      "operatingSystem": "Android",
+      "applicationCategory": "GameApplication",
+      "description": "Can you clear it? Blast matching neon cubes, chain combos and unlock badges.",
+      "url": "https://burnschronikstudios.com/games/neon-cube-blasters/",
+      "image": "https://burnschronikstudios.com/assets/games/neon-cube-blasters/icon-512.webp",
+      "author": {
+        "@type": "Organization",
+        "name": "BurnsChronik Games"
+      },
+      "publisher": {
+        "@id": "https://burnschronikstudios.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "installUrl": "https://play.google.com/store/apps/details?id=com.burnschronik.neonblockblasters"
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<div class="wrap">
-  <header class="nav">
-    <a class="brand" href="#top">BurnsChronik <span>Studios</span></a>
-    <nav><a href="#about">About</a><a href="#games">Games</a><a href="#contact">Contact</a></nav>
-  </header>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="/">
+      <img src="/assets/brand/mark.svg" width="36" height="36" alt="">
+      <span class="brand-name"><span>BurnsChronik</span><span class="brand-em">Studios</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary"><a href="/games/">Games</a><a href="/apps/">Apps</a><a href="/about/">About</a><a href="/more/">More<span class="sr-only"> from Sean</span></a><a href="/contact/">Contact</a></nav>
+  </div>
+</header>
+<main id="content">
+<section class="hero">
+  <div class="wrap hero-copy">
+    <p class="eyebrow">Temecula, California</p>
+    <h1>Two games live.<br>More on the way.</h1>
+    <p class="lede">Melt Merge and Neon Cube Blasters are on Google Play from BurnsChronik Games. BurnsChronik Studios is also building apps for everyday life.</p>
+    <div class="cta-row">
+      <a class="btn" href="/games/">See the games</a>
+      <a class="btn btn-ghost" href="/apps/">See the apps</a>
+    </div>
+  </div>
+  <div class="hero-scene" aria-hidden="true">
+    <div class="hero-sun"></div>
+    <div class="hero-floor"></div>
+    <div class="hero-scan"></div>
+  </div>
+</section>
+<section class="section" id="games">
+  <div class="wrap">
+    <h2>On Google Play</h2>
+    <p class="lede">Two games from the BurnsChronik Games label are live. Descriptions match the Play listings.</p>
+    <div class="live-grid">
+  <article class="game-card">
+    <div class="shot"><img src="/assets/games/melt-merge/01.webp" alt="Melt Merge screenshot: a chain of ice blocks on the puzzle board" width="333" height="592" loading="lazy" decoding="async"></div>
+    <div class="card-body">
+      <img src="/assets/games/melt-merge/icon.webp" alt="" width="192" height="192" class="card-icon" loading="lazy" decoding="async">
+      <span class="tag tag-live">Live on Google Play</span>
+      <h3><a href="/games/melt-merge/">Melt Merge</a></h3>
+      <p>Melt ice, merge steam in a cozy merge puzzle. Santa's Village is live!</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.burnschronik.latent" target="_blank" rel="noopener noreferrer">Play on Google Play<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="link-quiet" href="/games/melt-merge/">Details</a>
+        <a class="link-quiet" href="/privacy/latent/">Privacy</a>
+      </div>
+    </div>
+  </article>
+  <article class="game-card">
+    <div class="shot"><img src="/assets/games/neon-cube-blasters/01.webp" alt="Neon Cube Blasters screenshot: neon cubes breaking apart, with the line Can you clear it?" width="960" height="540" loading="lazy" decoding="async"></div>
+    <div class="card-body">
+      <img src="/assets/games/neon-cube-blasters/icon.webp" alt="" width="192" height="192" class="card-icon" loading="lazy" decoding="async">
+      <span class="tag tag-live">Live on Google Play</span>
+      <h3><a href="/games/neon-cube-blasters/">Neon Cube Blasters</a></h3>
+      <p>Can you clear it? Blast matching neon cubes, chain combos and unlock badges.</p>
+      <div class="actions">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.burnschronik.neonblockblasters" target="_blank" rel="noopener noreferrer">Play on Google Play<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="link-quiet" href="/games/neon-cube-blasters/">Details</a>
+        <a class="link-quiet" href="/privacy/neon-cube-blasters/">Privacy</a>
+      </div>
+    </div>
+  </article>
 </div>
-
-<main id="top">
-<div class="hero"><div class="wrap">
-  <h1>Independent apps and games, <em>built by one person</em>.</h1>
-  <p>BurnsChronik Studios is a solo, self-funded studio in Temecula, California. We make polished, playable apps and games, and ship them ourselves.</p>
-  <a class="btn" href="#games">See our games</a>
-</div></div>
-
-<section id="about"><div class="wrap">
-  <h2>About the studio</h2>
-  <p class="lead">Founded by Sean Burns, BurnsChronik Studios is a small, independent, self-funded studio building apps and games for Android. Games live under our <strong>BurnsChronik Games</strong> label, and we are expanding into non-game apps too.</p>
-  <div class="note">Non-game apps are coming soon. Utilities and everyday tools are in development alongside the games.</div>
-</div></section>
-
-<section id="games" class="games"><div class="wrap">
-  <h2>BurnsChronik Games</h2>
-  <p class="lead">The games label of BurnsChronik Studios. Free to play on Google Play.</p>
-
-  <h3>Available now</h3>
-  <div class="grid">
-    <article class="card">
-      <span class="tag live">Live on Google Play</span>
-      <h3>Melt Merge</h3>
-      <p>A merge puzzle game from BurnsChronik Games.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.burnschronik.latent">Get it on Google Play</a> &middot; <a href="https://burnschronik-oss.github.io/privacy/latent/">Privacy</a>
-    </article>
-    <article class="card">
-      <span class="tag live">Live on Google Play</span>
-      <h3>Neon Cube Blasters</h3>
-      <p>A 3D neon puzzle game from BurnsChronik Games.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.burnschronik.neonblockblasters">Get it on Google Play</a> &middot; <a href="https://burnschronik-oss.github.io/privacy/neon-cube-blasters/">Privacy</a>
-    </article>
   </div>
-
-  <h3 style="margin-top:2rem">Coming soon</h3>
-  <div class="grid">
-    <article class="card"><span class="tag soon">Coming soon</span><h3>OVERLAND</h3><p>Off-road racing.</p></article>
-    <article class="card"><span class="tag soon">Coming soon</span><h3>Defend Mars!</h3><p>Defend the outpost on Mars.</p></article>
-    <article class="card"><span class="tag soon">Coming soon</span><h3>Aetherion</h3><p>A seedship strategy game.</p></article>
-    <article class="card"><span class="tag soon">Coming soon</span><h3>BOLT CIRCUIT</h3><p>Tabletop RC combat racing.</p></article>
+</section>
+<section class="section" id="coming-soon">
+  <div class="wrap">
+    <h2>Coming soon</h2>
+    <p class="lede">These games are not on a public store yet. The panels are placeholders, not released artwork.</p>
+    <div class="soon-grid"><article class="soon-card">
+      <div class="ph ph-overland" aria-hidden="true"></div>
+      <div class="card-body">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3>OVERLAND</h3>
+        <p>Off-road rally. Finished and awaiting Google Play approval.</p>
+        <p class="meta"><a href="/privacy/overland/">Privacy policy</a></p>
+      </div>
+    </article>
+<article class="soon-card">
+      <div class="ph ph-mars" aria-hidden="true"></div>
+      <div class="card-body">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3>Defend Mars!</h3>
+        <p>Defend the outpost on Mars.</p>
+        <p class="meta"><a href="/privacy/defend-mars/">Privacy policy</a></p>
+      </div>
+    </article>
+<article class="soon-card">
+      <div class="ph ph-aetherion" aria-hidden="true"></div>
+      <div class="card-body">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3>Aetherion</h3>
+        <p>A seedship strategy game.</p>
+        <p class="meta"><a href="/privacy/aetherion/">Privacy policy</a></p>
+      </div>
+    </article>
+<article class="soon-card">
+      <div class="ph ph-bolt" aria-hidden="true"></div>
+      <div class="card-body">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3>BOLT CIRCUIT</h3>
+        <p>Tabletop RC combat racing.</p>
+        <p class="meta"><a href="/privacy/bolt-circuit/">Privacy policy</a></p>
+      </div>
+    </article>
+<article class="soon-card">
+      <div class="ph ph-civitas" aria-hidden="true"></div>
+      <div class="card-body">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3>Civitas Mars</h3>
+        <p>A Mars colony simulator for PC.</p>
+        
+      </div>
+    </article></div>
   </div>
-</div></section>
-
-<section id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <p class="lead">Questions, press, partnerships or support: <a href="mailto:sean@burnschronikstudios.com">sean@burnschronikstudios.com</a></p>
-  <p><a href="https://burnschronik-oss.github.io/support/">Support</a> &middot; <a href="https://burnschronik-oss.github.io/">Privacy policies</a></p>
-</div></section>
+</section>
+<section class="section" id="apps">
+  <div class="wrap">
+    <h2>Apps</h2>
+    <p class="lede">Non-game work from BurnsChronik Studios. Kitchen Sight is coming soon. It is not on the public store yet.</p>
+    <div class="app-feature">
+      <div>
+        <img src="/assets/apps/kitchen-sight/icon.webp" alt="" width="192" height="192" class="card-icon" loading="lazy" decoding="async">
+        <span class="tag tag-soon">Coming soon</span>
+        <h3><a href="/apps/kitchen-sight/">Kitchen Sight: Pantry Meals</a></h3>
+        <p>Barcode overlay and on-device label reading. Cook from food you already have.</p>
+        <div class="actions">
+          <a class="btn" href="/apps/kitchen-sight/">About the app</a>
+          <a class="link-quiet" href="/privacy/kitchen-sight/">Privacy</a>
+        </div>
+      </div>
+      <img src="/assets/apps/kitchen-sight/feature.webp" alt="Kitchen Sight feature graphic: cook tonight from the food you already have, with barcode overlay, offline use, and no account." width="1024" height="500" class="feature" loading="lazy" decoding="async">
+    </div>
+    <p class="pipeline">More apps are in the pipeline.</p>
+  </div>
+</section>
+<section class="section" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede"><a href="mailto:sean@burnschronikstudios.com">sean@burnschronikstudios.com</a></p>
+    <p class="inline-links"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="/contact/">Contact page</a></p>
+  </div>
+</section>
 </main>
-
-<footer><div class="wrap">
-  <a href="https://burnschronik-oss.github.io/">Privacy</a>
-  <a href="https://burnschronik-oss.github.io/support/">Support</a>
-  <a href="mailto:sean@burnschronikstudios.com">sean@burnschronikstudios.com</a>
-  <p>&copy; 2026 BurnsChronik Studios. Temecula, CA. All rights reserved.</p>
-</div></footer>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">BurnsChronik Studios</p>
+    <p>Games and apps from Temecula, California.</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/games/">Games</a>
+      <a href="/apps/">Apps</a>
+      <a href="/about/">About</a>
+      <a href="/press/">Press kit</a>
+      <a href="/more/">More from Sean</a>
+      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/">Support</a>
+    </nav>
+    <p><a href="mailto:sean@burnschronikstudios.com">sean@burnschronikstudios.com</a></p>
+    <p class="legal">© 2026 BurnsChronik Studios. Temecula, CA. All rights reserved.</p>
+  </div>
+</footer>
 </body>
 </html>
