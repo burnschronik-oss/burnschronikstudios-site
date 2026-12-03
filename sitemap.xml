@@ -2,111 +2,134 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://burnschronikstudios.com/about/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/aetherion/privacy.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/ai-consulting/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/apps/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/apps/kitchen-sight/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/boltcircuit/privacy.html</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/contact/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/games/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/games/melt-merge/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/games/neon-cube-blasters/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/index.html</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/more/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/press/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/aetherion/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/bolt-circuit/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/defend-mars/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/kitchen-sight/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/latent/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/mars-trail/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/masamune/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/neon-cube-blasters/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/privacy/overland/</loc>
-    <lastmod>2026-12-02</lastmod>
-  </url>
-  <url>
-    <loc>https://burnschronikstudios.com/support/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/games/aetherion/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/games/bolt-circuit/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/games/defend-mars/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://burnschronikstudios.com/games/overland/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://burnschronikstudios.com/games/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/games/masamune/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/games/melt-merge/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/games/neon-cube-blasters/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/games/overland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/latent/privacy.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/more/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/overland/privacy.html</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/press/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/aetherion/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/bolt-circuit/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/defend-mars/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/kitchen-sight/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/latent/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/mars-trail/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/masamune/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/neon-cube-blasters/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/privacy/overland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/site-privacy/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://burnschronikstudios.com/support/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://burnschronikstudios.com/work-with-us/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>
-
