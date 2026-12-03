@@ -464,6 +464,18 @@ p { margin: 0 0 0.9rem; }
 
 /* Apps */
 
+.service-grid {
+  display: grid;
+  gap: 1rem;
+}
+.service-grid .panel { height: 100%; }
+.proof-list {
+  margin: 0 0 1.25rem;
+  padding-left: 1.15rem;
+}
+.proof-list li { margin: 0.35rem 0; }
+.proof-list a { display: inline-flex; align-items: center; min-height: 44px; }
+
 .app-feature {
   display: grid;
   gap: 1.25rem;
@@ -593,6 +605,7 @@ p { margin: 0 0 0.9rem; }
   .live-grid { grid-template-columns: 1fr 1fr; }
   .soon-grid { grid-template-columns: 1fr 1fr; }
   .app-feature { grid-template-columns: 1.05fr 0.95fr; }
+  .service-grid { grid-template-columns: repeat(3, 1fr); }
   .two { grid-template-columns: 1fr 1fr; align-items: start; }
   .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .gallery .wide { grid-column: span 2; }
