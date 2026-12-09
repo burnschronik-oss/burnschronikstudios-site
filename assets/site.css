@@ -621,3 +621,50 @@ p { margin: 0 0 0.9rem; }
   html { scroll-behavior: auto; }
   .hero-floor { animation: none; }
 }
+
+/* Neon Cube Blasters 2.0 major-update banner and badge. */
+.tag-update {
+  background: linear-gradient(90deg, #ff4ad8, #ff9a3c);
+  color: #1a0414;
+  box-shadow: 0 0 0 1px rgba(255, 154, 220, 0.55), 0 0 14px rgba(255, 74, 216, 0.45);
+}
+.update-section { padding-top: 1.6rem; }
+.update-banner {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.25rem;
+  border-radius: calc(var(--radius) + 0.2rem);
+  border: 1px solid rgba(255, 74, 216, 0.55);
+  background:
+    radial-gradient(circle at 85% 20%, rgba(255, 74, 216, 0.22), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(92, 225, 255, 0.16), transparent 55%),
+    linear-gradient(160deg, #1a0b2e 0%, #0d1424 60%, #1c0a1a 100%);
+  box-shadow: 0 0 28px rgba(255, 74, 216, 0.22), inset 0 0 0 1px rgba(154, 244, 255, 0.12);
+}
+.update-title {
+  font-size: clamp(1.6rem, 4.2vw, 2.6rem);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: linear-gradient(90deg, var(--cyan-strong) 0%, #ffffff 45%, var(--magenta) 100%);
+  color: #ffffff;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(255, 74, 216, 0.35));
+}
+.update-blurb { color: var(--text); font-size: 1.05rem; max-width: 38rem; }
+.update-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(154, 244, 255, 0.35);
+  box-shadow: 0 0 22px rgba(92, 225, 255, 0.25);
+}
+.gallery picture { display: block; }
+.game-card .shot picture { display: contents; }
+
+@media (min-width: 880px) {
+  .update-banner { grid-template-columns: 0.9fr 1.1fr; padding: 1.75rem; gap: 2rem; }
+}
